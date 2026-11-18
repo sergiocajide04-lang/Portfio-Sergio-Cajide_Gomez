@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es" class="h-full antialiased" style="--font-geist-sans:'Geist Variable';--font-geist-mono:'Geist Mono Variable'">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="robots" content="noindex" />
+    <title>My Finance (demo)</title>
+    <link rel="icon" href="./assets/favicon-CstuT14p.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        function setTheme(t) {
+          var d = document.documentElement;
+          if (t === "light" || t === "dark") d.dataset.theme = t; else delete d.dataset.theme;
+        }
+        window.__setTheme = setTheme;
+        var t = "system";
+        try { t = localStorage.getItem("theme") || "system"; } catch (e) {}
+        setTheme(t);
+      })();
+    </script>
+    <script defer src="./assets/index-BM36UFD9.js"></script>
+  </head>
+  <body class="min-h-full bg-bg text-fg">
+    <div id="root"></div>
+    <noscript>Esta demo necesita JavaScript.</noscript>
+  </body>
+</html>

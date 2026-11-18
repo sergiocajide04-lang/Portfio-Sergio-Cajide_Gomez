@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <title>REFRUN · Demo</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <style>
+      .demo-bar{position:relative;z-index:60;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.35rem .9rem;padding:.5rem 1rem;background:#c9f04d;color:#151614;font:600 12.5px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center}
+      .demo-bar a{color:inherit;font-weight:700;text-underline-offset:3px;white-space:nowrap}
+      .demo-bar a:focus-visible{outline:2px solid #151614;outline-offset:2px;border-radius:2px}
+    </style>
+    <script defer src="./assets/index-CoEFQByV.js"></script>
+  </head>
+  <body>
+    <div class="demo-bar" role="note">
+      <span data-es="Entorno de demostración. Todos los datos son ficticios." data-en="Demo environment. All data is fictitious.">Entorno de demostración. Todos los datos son ficticios.</span>
+      <a href="../../index.html#proj-refrun" data-es="← Volver al portfolio" data-en="← Back to portfolio">← Volver al portfolio</a>
+    </div>
+    <div id="root"></div>
+    <script>
+      try {
+        if (localStorage.getItem('portfolio-lang') === 'en' || /[?&]lang=en/.test(location.search))
+          document.querySelectorAll('.demo-bar [data-en]').forEach(function (n) { n.textContent = n.getAttribute('data-en'); });
+      } catch (e) {}
+    </script>
+  </body>
+</html>

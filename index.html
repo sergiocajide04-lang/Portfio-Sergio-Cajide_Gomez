@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Schibsted+Grotesk:wght@400..700&display=swap">
-  <link rel="stylesheet" href="style.css?v=2026-10-21">
+  <link rel="stylesheet" href="style.css?v=2026-11-18c">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -33,10 +33,10 @@
         <ul class="nav-list" id="navList">
           <li><a href="#sobre-mi">Perfil</a></li>
           <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
           <li><a href="#formacion">Formación</a></li>
           <li><a href="#certificaciones">Certificaciones</a></li>
           <li><a href="#herramientas">Herramientas</a></li>
-          <li><a href="#proyectos">Proyectos</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
       </nav>
@@ -62,13 +62,13 @@
       </div>
       <ul class="menu-list" id="menuList">
         <li><a href="#sobre-mi">Perfil</a></li>
-        <li><a href="#habilidades">Habilidades</a></li>
         <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
         <li><a href="#formacion">Formación</a></li>
         <li><a href="#tfg">TFG</a></li>
         <li><a href="#certificaciones">Certificaciones</a></li>
         <li><a href="#herramientas">Herramientas</a></li>
-        <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#cursos">Cursos</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
@@ -90,7 +90,7 @@
           <p class="hero-kicker">Data Science · Data Analytics · Transformación digital</p>
           <h1 class="hero-name" id="heroName">
             <span class="hero-name-line">Sergio</span>
-            <span class="hero-name-line">Cajide <em class="nowrap">Gómez</em></span>
+            <span class="hero-name-line">Cajide <span class="nowrap">Gómez</span></span>
           </h1>
           <p class="hero-headline" data-i18n="hero.headline">Leo el negocio <span class="marker">a través de sus datos.</span></p>
           <p class="hero-lede">Graduado en Empresa y Tecnología, con prácticas en revenue management y marketing digital. Ahora, especializándome en análisis y ciencia de datos.</p>
@@ -119,7 +119,7 @@
           <div class="profile-text">
             <header class="chapter-head reveal">
               <p class="kicker">Perfil</p>
-              <h2 class="chapter-title" id="t-perfil" data-i18n="title.perfil">Empresa, tecnología <em>y datos</em></h2>
+              <h2 class="chapter-title" id="t-perfil" data-i18n="title.perfil">Empresa, tecnología y datos</h2>
             </header>
             <p class="profile-lead reveal">Me interesa cómo los datos y la tecnología ayudan a entender un negocio y a tomar mejores decisiones.</p>
             <div class="profile-body reveal">
@@ -128,8 +128,9 @@
               <p data-i18n="profile.p3">Fuera del trabajo, entreno en el Hockey Club Riazor y arbitro partidos de competiciones regionales de hockey sobre patines.</p>
             </div>
             <p class="profile-links reveal">
-              <a class="link" href="#habilidades">Habilidades</a>
               <a class="link" href="#experiencia">Experiencia</a>
+              <a class="link" href="#proyectos">Proyectos</a>
+              <a class="link" href="#habilidades">Habilidades</a>
               <a class="link" href="#certificaciones">Certificaciones</a>
               <a class="link" href="#herramientas">Herramientas</a>
             </p>
@@ -159,46 +160,12 @@
       </div>
     </section>
 
-    <!-- ============ HABILIDADES ============ -->
-    <section class="chapter" id="habilidades" aria-labelledby="t-skills">
-      <div class="wrap">
-        <header class="chapter-head reveal">
-          <p class="kicker">Habilidades</p>
-          <h2 class="chapter-title" id="t-skills" data-i18n="title.skills">Habilidades <em>principales</em></h2>
-        </header>
-
-        <div class="skills-panel reveal" id="skillsPanel">
-          <div class="skills-top">
-            <p class="skills-stat"><span class="skills-count" data-i18n-skip>20</span><span class="skills-stat-label">habilidades en 4 áreas</span></p>
-          </div>
-        <div class="skillset-grid">
-          <div class="skillset-group">
-            <p class="skillset-head">Análisis de datos</p>
-            <ul class="chips" role="list"><li>Limpieza de datos</li><li>Análisis exploratorio (EDA)</li><li>Análisis de correlación</li><li>KPIs</li><li>Forecasting</li><li>Visualización interactiva</li></ul>
-          </div>
-          <div class="skillset-group">
-            <p class="skillset-head">Machine learning</p>
-            <ul class="chips" role="list"><li>Regresión logística</li><li>Árboles de decisión</li><li>Aprendizaje no supervisado</li><li>Evaluación de modelos</li><li>IA generativa</li></ul>
-          </div>
-          <div class="skillset-group">
-            <p class="skillset-head">Negocio</p>
-            <ul class="chips" role="list"><li>Análisis de negocio</li><li>Decisiones basadas en datos</li><li>Transformación digital</li><li>Gestión de proyectos</li></ul>
-          </div>
-          <div class="skillset-group">
-            <p class="skillset-head">Competencias</p>
-            <ul class="chips" role="list"><li>Liderazgo</li><li>Comunicación</li><li>Resolución de problemas</li><li>Trabajo en equipo</li><li>Creatividad</li></ul>
-          </div>
-        </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ EXPERIENCIA ============ -->
     <section class="chapter" id="experiencia" aria-labelledby="t-exp">
       <div class="wrap">
         <header class="chapter-head reveal">
           <p class="kicker">Experiencia</p>
-          <h2 class="chapter-title" id="t-exp" data-i18n="title.exp">Experiencia <em>profesional</em></h2>
+          <h2 class="chapter-title" id="t-exp" data-i18n="title.exp">Experiencia profesional</h2>
         </header>
 
         <div class="jobs">
@@ -316,12 +283,174 @@
       </div>
     </section>
 
+    <!-- ============ PROYECTOS ============ -->
+    <section class="chapter" id="proyectos" aria-labelledby="t-proj">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <p class="kicker">Proyectos</p>
+          <h2 class="chapter-title" id="t-proj" data-i18n="title.proj">Proyectos y programas</h2>
+        </header>
+
+        <div class="projects">
+          <article class="project project--feature project--app reveal" id="proj-myfinance" aria-labelledby="p-myfinance">
+            <div class="project-media project-media--shot project-media--phone project-media--phones">
+              <img src="img/projects/myfinance-movil.webp" width="780" height="1560" alt="Pantalla de inicio de la demo de MyFinance en el móvil, con datos ficticios: patrimonio total, gráfico de evolución e indicadores" loading="lazy">
+              <img src="img/projects/myfinance-movil-inversiones.webp" width="780" height="1560" alt="Pantalla de inversiones de la demo de MyFinance en el móvil, con datos ficticios: valor de la cartera, rentabilidad y evolución" loading="lazy">
+            </div>
+            <div class="project-body">
+              <p class="project-meta"><span>Proyecto personal · Aplicación web</span><span class="tabular">2026</span></p>
+              <h3 class="project-title" id="p-myfinance">MyFinance <span>Finanzas personales en un solo panel</span></h3>
+              <p class="project-lead">Aplicación de finanzas personales que reúne en un solo panel las cuentas bancarias, conectadas a la aplicación, y la cartera de inversiones. Es solo de consulta: no hace pagos ni operaciones y nunca pide ni guarda las claves bancarias.</p>
+              <dl class="project-facts">
+                <div><dt>Problema</dt><dd>Las cuentas de varios bancos y las inversiones estaban repartidas en aplicaciones distintas.</dd></div>
+                <div><dt>Objetivo</dt><dd>Ver en un único sitio, de forma privada y segura, el patrimonio, los movimientos, los gastos y la cartera.</dd></div>
+                <div><dt>Mi aportación</dt><dd>Proyecto personal: arquitectura, base de datos, integraciones, diseño de la interfaz y desarrollo.</dd></div>
+              </dl>
+              <ul class="project-features" aria-label="Funcionalidades">
+                <li>Conexión de solo lectura con los bancos mediante Open Banking (PSD2) y sincronización automática.</li>
+                <li>Patrimonio total y su evolución, sumando cuentas e inversiones.</li>
+                <li>Movimientos con búsqueda y filtros, categorización automática y reglas por comercio.</li>
+                <li>Analítica de ingresos, gastos, ahorro y comercios por periodos.</li>
+                <li>Cartera de inversiones: posiciones, rentabilidad, dividendos y ficha de cada valor.</li>
+                <li>Asistente que responde preguntas en lenguaje natural sobre gastos, saldos y cartera, sin IA externa.</li>
+                <li>Acceso privado con verificación en dos pasos obligatoria y exportación de datos en JSON y CSV.</li>
+                <li>Aplicación instalable (PWA) con modo claro y oscuro.</li>
+              </ul>
+              <ul class="tags project-stack" aria-label="Tecnologías">
+                <li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Supabase · PostgreSQL</li><li>Open Banking</li><li>Recharts</li><li>Zod</li><li>Vercel</li>
+              </ul>
+              <div class="project-actions">
+                <a class="btn btn--accent btn--sm" href="demos/myfinance/index.html" aria-label="Explorar demo de MyFinance">Explorar demo <span aria-hidden="true">→</span></a>
+                <p class="project-note">Demo con datos ficticios. La aplicación y su código son privados.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project--feature project--app project--reverse reveal" id="proj-refrun" aria-labelledby="p-refrun">
+            <div class="project-media project-media--shot project-media--phone">
+              <img src="img/projects/refrun.webp" width="780" height="1560" alt="Pantalla de inicio de la demo de REFRUN con datos ficticios: kilómetros pendientes, cumplimiento de la temporada y accesos a registrar" loading="lazy">
+            </div>
+            <div class="project-body">
+              <p class="project-meta"><span>Proyecto personal · Aplicación web (PWA)</span><span class="tabular">2026</span></p>
+              <h3 class="project-title" id="p-refrun">REFRUN <span>Reto de carrera para árbitros de hockey sobre patines</span></h3>
+              <p class="project-lead">Aplicación para un grupo de árbitros de hockey sobre patines: los goles y las tarjetas de cada partido se convierten en los kilómetros que el árbitro debe correr esa semana. Calcula objetivos y cumplimiento y muestra la clasificación de toda la temporada.</p>
+              <ul class="project-features" aria-label="Funcionalidades">
+                <li>Registro de partidos con cálculo automático del objetivo semanal en kilómetros.</li>
+                <li>Registro de entrenamientos leyendo capturas de Strava, Apple Fitness o máquinas de gimnasio (OCR en el navegador; las imágenes no se suben).</li>
+                <li>Clasificación semanal y de temporada, estadísticas y perfil de cada árbitro.</li>
+                <li>Grupos con invitaciones, roles, temporadas e historial de cambios.</li>
+                <li>Recordatorios con notificaciones push e instalación en el móvil.</li>
+              </ul>
+              <ul class="tags project-stack" aria-label="Tecnologías">
+                <li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>Supabase · PostgreSQL</li><li>Tesseract.js</li><li>PWA</li>
+              </ul>
+              <dl class="project-facts">
+                <div><dt>Mi aportación</dt><dd>Desarrollo íntegro: diseño, programación y publicación.</dd></div>
+              </dl>
+              <div class="project-actions">
+                <a class="btn btn--accent btn--sm" href="demos/refrun/index.html" aria-label="Explorar demo de REFRUN">Explorar demo <span aria-hidden="true">→</span></a>
+                <a class="btn btn--line btn--sm" href="https://sergiocajide04-lang.github.io/Arbitruchos/acceso" target="_blank" rel="noopener" aria-label="Acceder a la aplicación REFRUN (se abre en una pestaña nueva)">Acceder a la aplicación <span aria-hidden="true">↗</span></a>
+                <a class="link" href="https://github.com/sergiocajide04-lang/Arbitruchos" target="_blank" rel="noopener">Ver código<span class="sr-only"> de REFRUN en GitHub (se abre en una pestaña nueva)</span> <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project--app reveal" id="proj-semana-santa" aria-labelledby="p-semana-santa">
+            <div class="project-media project-media--shot project-media--cover">
+              <img src="img/projects/semana-santa.webp" width="1280" height="800" alt="Portada de la web de la Semana Santa de León 2027" loading="lazy">
+            </div>
+            <div class="project-body">
+              <p class="project-meta"><span>Sitio web</span><span class="tabular">Edición 2027</span></p>
+              <h3 class="project-title" id="p-semana-santa">Semana Santa de León</h3>
+              <p>Web informativa de la Semana Santa de León 2027 para consultar el programa de procesiones y conocer las cofradías.</p>
+              <ul class="project-features project-features--compact" aria-label="Funcionalidades">
+                <li>Programa día a día con horarios, itinerarios, pasos y cofradías.</li>
+                <li>Mapas de los recorridos y cuenta atrás.</li>
+                <li>Las 16 cofradías con su historia, bandas y carteles.</li>
+              </ul>
+              <dl class="project-facts">
+                <div><dt>Mi aportación</dt><dd>Diseño y desarrollo de la web.</dd></div>
+              </dl>
+              <div class="project-actions">
+                <a class="btn btn--line btn--sm" href="https://sergiocajide04-lang.github.io/Semana_Santa_Leon/" target="_blank" rel="noopener" aria-label="Visitar el proyecto Semana Santa de León (se abre en una pestaña nueva)">Visitar proyecto <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="programs reveal" aria-labelledby="t-programs">
+          <h3 class="programs-title" id="t-programs">Programas</h3>
+          <ul class="program-list">
+            <li class="program" id="proj-atlic">
+              <div class="program-logo"><img src="img/logo_atlic.png" width="180" height="66" alt="Logotipo de ATLIC, Atlantic Innoblue Communities" loading="lazy"></div>
+              <div class="program-head">
+                <h4 class="program-name">ATLIC · Atlantic Innoblue Communities</h4>
+                <p class="program-meta">Proyecto europeo · <span class="tabular">Ene — Nov 2024</span></p>
+              </div>
+              <p class="program-text">Proyecto europeo de innovación y desarrollo de comunidades del Atlántico. Participé en actividades de colaboración con equipos de varios países, trabajando la comunicación intercultural y la gestión de proyectos.</p>
+            </li>
+            <li class="program" id="proj-olives">
+              <div class="program-logo"><img src="img/logo_erasmus.png" width="592" height="147" alt="Logotipo de Erasmus+" loading="lazy"></div>
+              <div class="program-head">
+                <h4 class="program-name">Green Olives Europe</h4>
+                <p class="program-meta">Erasmus+ · <span class="tabular">Nov 2024</span></p>
+              </div>
+              <p class="program-text">Proyecto Erasmus+ sobre sostenibilidad y emprendimiento verde. Con él obtuve el Youthpass, el certificado de la Unión Europea que reconoce lo aprendido en programas de educación no formal.</p>
+            </li>
+            <li class="program" id="proj-santander">
+              <div class="program-logo"><img src="img/logo_santander.png" width="180" height="100" alt="Logotipo de Santander X Explorer" loading="lazy"></div>
+              <div class="program-head">
+                <h4 class="program-name">Santander X Explorer</h4>
+                <p class="program-meta">Programa de emprendimiento · <span class="tabular">Ene — Abr 2024</span></p>
+              </div>
+              <p class="program-text">Programa de Santander X para desarrollar habilidades emprendedoras y conectar con el ecosistema de startups y talento joven.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HABILIDADES ============ -->
+    <section class="chapter" id="habilidades" aria-labelledby="t-skills">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <p class="kicker">Habilidades</p>
+          <h2 class="chapter-title" id="t-skills" data-i18n="title.skills">Habilidades principales</h2>
+        </header>
+
+        <div class="skills-panel reveal" id="skillsPanel">
+          <div class="skills-top">
+            <p class="skills-stat"><span class="skills-count" data-i18n-skip>20</span><span class="skills-stat-label">habilidades en 4 áreas</span></p>
+          </div>
+        <div class="skillset-grid">
+          <div class="skillset-group">
+            <p class="skillset-head">Análisis de datos</p>
+            <ul class="chips" role="list"><li>Limpieza de datos</li><li>Análisis exploratorio (EDA)</li><li>Análisis de correlación</li><li>KPIs</li><li>Forecasting</li><li>Visualización interactiva</li></ul>
+          </div>
+          <div class="skillset-group">
+            <p class="skillset-head">Machine learning</p>
+            <ul class="chips" role="list"><li>Regresión logística</li><li>Árboles de decisión</li><li>Aprendizaje no supervisado</li><li>Evaluación de modelos</li><li>IA generativa</li></ul>
+          </div>
+          <div class="skillset-group">
+            <p class="skillset-head">Negocio</p>
+            <ul class="chips" role="list"><li>Análisis de negocio</li><li>Decisiones basadas en datos</li><li>Transformación digital</li><li>Desarrollo de aplicaciones web</li><li>Gestión de proyectos</li></ul>
+          </div>
+          <div class="skillset-group">
+            <p class="skillset-head">Competencias</p>
+            <ul class="chips" role="list"><li>Liderazgo</li><li>Comunicación</li><li>Resolución de problemas</li><li>Trabajo en equipo</li><li>Creatividad</li></ul>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ FORMACIÓN ============ -->
     <section class="chapter" id="formacion" aria-labelledby="t-form">
       <div class="wrap">
         <header class="chapter-head reveal">
           <p class="kicker">Formación</p>
-          <h2 class="chapter-title" id="t-form" data-i18n="title.form">Formación <em>académica</em></h2>
+          <h2 class="chapter-title" id="t-form" data-i18n="title.form">Formación académica</h2>
         </header>
 
         <article class="degree reveal" aria-labelledby="degreeTitle">
@@ -381,7 +510,7 @@
       <div class="wrap">
         <header class="chapter-head reveal">
           <p class="kicker">Especialización en datos</p>
-          <h2 class="chapter-title" id="t-cert" data-i18n="title.cert">Certificaciones en <em>datos y analítica</em></h2>
+          <h2 class="chapter-title" id="t-cert" data-i18n="title.cert">Certificaciones en datos y analítica</h2>
           <p class="chapter-lead">Pulsa una tarjeta para ver su reverso. Los diplomas de IBM y Google se pueden ampliar y verificar en Coursera.</p>
         </header>
 
@@ -491,7 +620,7 @@
       <div class="wrap">
         <header class="chapter-head reveal">
           <p class="kicker">Herramientas</p>
-          <h2 class="chapter-title" id="t-tools" data-i18n="title.tools">Herramientas <em>y tecnologías</em></h2>
+          <h2 class="chapter-title" id="t-tools" data-i18n="title.tools">Herramientas y tecnologías</h2>
           <p class="chapter-lead">Las herramientas que utilizo.</p>
         </header>
 
@@ -505,10 +634,13 @@
               <li class="marquee-item"><img src="img/tools/plotly.svg" width="40" height="40" alt="" loading="lazy"><span>Plotly</span></li>
               <li class="marquee-item"><img src="img/tools/powerbi.png" width="121" height="160" alt="" loading="lazy"><span>Power BI</span></li>
               <li class="marquee-item"><img src="img/logo_excel.png" width="70" height="70" alt="" loading="lazy"><span>Excel</span></li>
-              <li class="marquee-item"><img src="img/tools/java.svg" width="40" height="40" alt="" loading="lazy"><span>Java</span></li>
               <li class="marquee-item"><img src="img/logo_html.png" width="60" height="60" alt="" loading="lazy"><span>HTML</span></li>
               <li class="marquee-item"><img src="img/logo_css.png" width="60" height="60" alt="" loading="lazy"><span>CSS</span></li>
               <li class="marquee-item"><img src="img/tools/javascript.png" width="211" height="240" alt="" loading="lazy"><span>JavaScript</span></li>
+              <li class="marquee-item"><img src="img/tools/typescript.svg" width="40" height="40" alt="" loading="lazy"><span>TypeScript</span></li>
+              <li class="marquee-item"><img src="img/tools/react.svg" width="40" height="40" alt="" loading="lazy"><span>React</span></li>
+              <li class="marquee-item"><img src="img/tools/postgresql.svg" width="40" height="40" alt="" loading="lazy"><span>PostgreSQL</span></li>
+              <li class="marquee-item"><img src="img/tools/git.svg" width="40" height="40" alt="" loading="lazy"><span>Git / GitHub</span></li>
               <li class="marquee-item"><img src="img/logo_vscode.png" width="80" height="80" alt="" loading="lazy"><span>VS Code</span></li>
             </ul>
           </div>
@@ -530,7 +662,6 @@
               <li class="tool"><span class="tool-logo tool-logo--wide"><img src="img/tools/sql.png" width="306" height="160" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">SQL</span><span class="tool-use">Consultas a bases de datos</span><span class="tool-where">IBM Data Science</span></span></li>
               <li class="tool"><span class="tool-logo"><img src="img/tools/r.svg" width="40" height="40" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">R</span><span class="tool-use">Análisis estadístico</span></span></li>
               <li class="tool"><span class="tool-logo"><img src="img/tools/plotly.svg" width="40" height="40" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">Plotly</span><span class="tool-use">Visualización interactiva</span></span></li>
-              <li class="tool"><span class="tool-logo"><img src="img/tools/java.svg" width="40" height="40" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">Java</span><span class="tool-use">Programación orientada a objetos</span></span></li>
             </ul>
           </section>
 
@@ -567,6 +698,10 @@
               <li class="tool"><span class="tool-logo"><img src="img/logo_html.png" width="60" height="60" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">HTML</span><span class="tool-use">Estructura de páginas web</span></span></li>
               <li class="tool"><span class="tool-logo"><img src="img/logo_css.png" width="60" height="60" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">CSS</span><span class="tool-use">Diseño y maquetación responsive</span></span></li>
               <li class="tool"><span class="tool-logo"><img src="img/tools/javascript.png" width="211" height="240" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">JavaScript</span><span class="tool-use">Interactividad web, como la de este portfolio</span></span></li>
+              <li class="tool"><span class="tool-logo"><img src="img/tools/typescript.svg" width="40" height="40" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">TypeScript</span><span class="tool-use">Aplicaciones web tipadas, como MyFinance y REFRUN</span></span></li>
+              <li class="tool"><span class="tool-logo"><img src="img/tools/react.svg" width="40" height="40" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">React</span><span class="tool-use">Interfaces de MyFinance y REFRUN</span></span></li>
+              <li class="tool"><span class="tool-logo"><img src="img/tools/postgresql.svg" width="40" height="40" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">PostgreSQL</span><span class="tool-use">Bases de datos de mis aplicaciones, con Supabase</span></span></li>
+              <li class="tool"><span class="tool-logo"><img src="img/tools/git.svg" width="40" height="40" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">Git / GitHub</span><span class="tool-use">Control de versiones y publicación de proyectos</span></span></li>
               <li class="tool"><span class="tool-logo"><img src="img/logo_vscode.png" width="80" height="80" alt="" loading="lazy"></span><span class="tool-text"><span class="tool-name">VS Code</span><span class="tool-use">Proyectos web y de Python</span></span></li>
             </ul>
           </section>
@@ -586,49 +721,12 @@
       </div>
     </section>
 
-    <!-- ============ PROYECTOS ============ -->
-    <section class="chapter" id="proyectos" aria-labelledby="t-proj">
-      <div class="wrap">
-        <header class="chapter-head reveal">
-          <p class="kicker">Proyectos</p>
-          <h2 class="chapter-title" id="t-proj" data-i18n="title.proj">Proyectos <em>y programas</em></h2>
-        </header>
-
-        <div class="projects">
-          <article class="project project--feature reveal" id="proj-atlic" aria-labelledby="p-atlic">
-            <div class="project-media"><img src="img/logo_atlic.png" width="180" height="66" alt="Logotipo de ATLIC, Atlantic Innoblue Communities" loading="lazy"></div>
-            <div class="project-body">
-              <p class="project-meta"><span>Proyecto europeo</span><span class="tabular">Ene — Nov 2024</span></p>
-              <h3 class="project-title" id="p-atlic">ATLIC <span>Atlantic Innoblue Communities</span></h3>
-              <p>Proyecto europeo de innovación y desarrollo de comunidades del Atlántico. Participé en actividades de colaboración con equipos de varios países, trabajando la comunicación intercultural y la gestión de proyectos.</p>
-            </div>
-          </article>
-          <article class="project reveal" id="proj-olives" aria-labelledby="p-olives">
-            <div class="project-media"><img src="img/logo_erasmus.png" width="592" height="147" alt="Logotipo de Erasmus+" loading="lazy"></div>
-            <div class="project-body">
-              <p class="project-meta"><span>Erasmus+</span><span class="tabular">Nov 2024</span></p>
-              <h3 class="project-title" id="p-olives">Green Olives Europe</h3>
-              <p>Proyecto Erasmus+ sobre sostenibilidad y emprendimiento verde. Con él obtuve el Youthpass, el certificado de la Unión Europea que reconoce lo aprendido en programas de educación no formal.</p>
-            </div>
-          </article>
-          <article class="project reveal" id="proj-santander" aria-labelledby="p-santander">
-            <div class="project-media"><img src="img/logo_santander.png" width="180" height="100" alt="Logotipo de Santander X Explorer" loading="lazy"></div>
-            <div class="project-body">
-              <p class="project-meta"><span>Programa de emprendimiento</span><span class="tabular">Ene — Abr 2024</span></p>
-              <h3 class="project-title" id="p-santander">Santander X Explorer</h3>
-              <p>Programa de Santander X para desarrollar habilidades emprendedoras y conectar con el ecosistema de startups y talento joven.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ CURSOS Y CERTIFICACIONES ============ -->
     <section class="chapter" id="cursos" aria-labelledby="t-cursos">
       <div class="wrap">
         <header class="chapter-head reveal">
           <p class="kicker">Formación complementaria</p>
-          <h2 class="chapter-title" id="t-cursos" data-i18n="title.cursos">Cursos y <em>certificaciones</em></h2>
+          <h2 class="chapter-title" id="t-cursos" data-i18n="title.cursos">Cursos y certificaciones</h2>
         </header>
 
         <ul class="courses">
@@ -766,7 +864,7 @@
     </div>
   </dialog>
 
-  <script src="i18n.js?v=2026-10-21"></script>
+  <script src="i18n.js?v=2026-11-18e"></script>
   <script src="app.js?v=2026-10-21"></script>
 </body>
 </html>

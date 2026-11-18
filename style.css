@@ -300,8 +300,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   letter-spacing: -0.005em;
   line-height: 1;
 }
-.brand-name em { color: var(--muted); }
-.brand:hover .brand-name em { color: var(--accent-ink); }
+.brand-name em { font-style: normal; }
 
 .nav-list { display: flex; gap: clamp(0.9rem, 1.6vw, 1.75rem); }
 .nav-list a {
@@ -463,8 +462,6 @@ html:not(.js) .lang-switch { display: none; }
   margin-left: -0.03em;
 }
 .hero-name-line { display: block; }
-/* «Cajide» va en redonda: en cursiva los puntos de «j» e «i» se juntan y se leen como «ï» */
-.hero-name em { font-weight: 300; letter-spacing: -0.005em; }
 .hero-headline {
   margin-top: clamp(1.25rem, 2.5vw, 2rem);
   max-width: 24ch;
@@ -543,7 +540,6 @@ html:not(.js) .lang-switch { display: none; }
   letter-spacing: -0.02em;
   line-height: 1.04;
 }
-.chapter-title em { font-weight: 300; color: var(--ink-2); }
 .chapter-lead { max-width: var(--measure); margin-top: var(--s-4); }
 
 /* ---------- 8. Perfil ---------- */
@@ -936,7 +932,6 @@ html:not(.js) .disclosure { display: none; }
 .chapter--dark :focus-visible { outline-color: var(--accent); }
 .chapter--dark .kicker, .chapter--dark .chapter-title { color: var(--night-text); }
 .chapter--dark .kicker::before { box-shadow: none; }
-.chapter--dark .chapter-title em { color: var(--night-muted); }
 
 .cert-status.cert-status--done { border-color: var(--night-text); color: var(--night-text); }
 .cert-status.cert-status--done::before { content: "✓"; width: auto; height: auto; border: 0; border-radius: 0; font-size: 0.95em; line-height: 1; }
@@ -1231,8 +1226,87 @@ html:not(.js) .cert-flip, html:not(.js) .cert-unflip { display: none; }
 .project-meta span + span { color: var(--muted); }
 .project-title { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.3rem); line-height: 1.05; letter-spacing: -0.01em; }
 .project--feature .project-title { font-size: clamp(2rem, 1.4rem + 2vw, 3rem); }
-.project-title span { display: block; margin-top: 0.3rem; font-size: 0.55em; font-style: italic; font-weight: 300; color: var(--ink-2); }
+.project-title span { display: block; margin-top: 0.45rem; font-family: var(--font-body); font-size: var(--fs-base); font-weight: 500; letter-spacing: 0; line-height: 1.35; color: var(--ink-2); }
 .project-body p:last-child { font-size: var(--fs-sm); }
+
+/* Programas: lista compacta, de menor peso que los proyectos */
+.programs { margin-top: clamp(3rem, 5vw, 4.5rem); }
+.programs-title {
+  padding-bottom: var(--s-3);
+  border-bottom: 1px solid var(--ink);
+  font-family: var(--font-body); font-size: var(--fs-sm); font-weight: 600;
+  letter-spacing: var(--track-caps); text-transform: uppercase;
+}
+.program {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 15rem) minmax(0, 1fr);
+  gap: var(--s-3) var(--s-6);
+  align-items: start;
+  padding-block: var(--s-5);
+  border-bottom: 1px solid var(--line);
+}
+.program-logo {
+  display: grid; place-items: center;
+  height: 56px; padding: var(--s-2) var(--s-3);
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius-sm);
+}
+.program-logo img { width: auto; max-width: 100%; height: auto; max-height: 36px; }
+.program-name { font-size: var(--fs-md); line-height: 1.2; letter-spacing: -0.005em; }
+.program-meta { margin-top: var(--s-1); font-size: var(--fs-sm); color: var(--muted); }
+.program-meta .tabular { white-space: nowrap; }
+.program-text { font-size: var(--fs-sm); color: var(--ink-2); max-width: var(--measure); }
+@media (max-width: 899px) {
+  .program { grid-template-columns: 96px minmax(0, 1fr); }
+  .program-logo { height: 48px; }
+  .program-text { grid-column: 1 / -1; }
+}
+
+/* Proyectos de software: captura en lugar de logotipo */
+.project--app .project-media--shot { background: var(--night); overflow: hidden; }
+.project--app .project-media--shot img { max-width: none; max-height: none; }
+.project--app:hover .project-media--shot img { transform: none; }
+.project--feature.project--app .project-media { flex-basis: 46%; min-height: 0; }
+.project--reverse { flex-direction: row-reverse; }
+.project--reverse .project-media { flex-basis: 34%; }
+/* REFRUN: la app en un móvil que asoma desde abajo */
+.project-media--phone { display: flex; align-items: flex-end; justify-content: center; padding: var(--s-6) var(--s-5) 0; }
+.project--app .project-media--phone img {
+  width: auto; height: auto; max-width: min(100%, 320px); max-height: 100%;
+  border: 1px solid var(--night-line); border-bottom: 0;
+  border-radius: 22px 22px 0 0; box-shadow: var(--shadow-night);
+}
+/* MyFinance: dos móviles, el segundo un poco más bajo */
+.project-media--phones { align-items: center; gap: 0; padding: var(--s-6) var(--s-5); }
+.project--app .project-media--phones img {
+  width: 54%; max-width: 300px; max-height: none;
+  border-bottom: 1px solid var(--night-line); border-radius: 22px;
+  translate: 6% 7%;
+}
+.project--app .project-media--phones img + img { position: relative; margin-left: -8%; translate: 0 -7%; }
+/* Semana Santa: portada recortada */
+.project-media--cover { height: 180px; padding: 0; }
+.project--app .project-media--cover img { width: 100%; height: 100%; object-fit: cover; object-position: center 46%; }
+.project--feature.project--app .project-body { align-content: start; gap: var(--s-4); }
+.project-lead { max-width: var(--measure); }
+.project-facts { display: grid; gap: var(--s-2); font-size: var(--fs-sm); }
+.project-facts div { display: grid; grid-template-columns: 8.5rem 1fr; gap: var(--s-3); padding-top: var(--s-2); border-top: 1px solid var(--line); }
+.project-facts dt { font-weight: 600; color: var(--ink); }
+.project-facts dd { color: var(--ink-2); }
+.project-features { display: grid; gap: var(--s-2); font-size: var(--fs-sm); color: var(--ink-2); }
+.project--feature .project-features { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-5); }
+.project-features li { position: relative; padding-left: 1.1rem; }
+.project-features li::before {
+  content: ""; position: absolute; left: 0; top: 0.55em;
+  width: 0.45rem; height: 0.45rem; border-radius: 2px;
+  background: var(--accent); box-shadow: inset 0 0 0 1px var(--accent-ink);
+}
+.project-stack { margin-top: 0; }
+.project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3) var(--s-4); margin-top: var(--s-2); }
+.project-actions .link { font-size: var(--fs-sm); font-weight: 600; }
+.project-body .project-note { flex-basis: 100%; font-size: var(--fs-xs); color: var(--muted); }
+@media (max-width: 1139px) {
+  .project--feature .project-features { grid-template-columns: 1fr; }
+}
 
 /* ---------- 14. Cursos y certificaciones ---------- */
 .courses {
@@ -1512,6 +1586,13 @@ html:not(.js) .cert-flip, html:not(.js) .cert-unflip { display: none; }
   .project--feature { flex-direction: column; }
   .project--feature .project-media { flex: none; min-height: 180px; }
   .project--feature .project-body { padding: var(--s-5); }
+  .project--feature.project--app .project-media { flex: none; min-height: 0; }
+  .project-media--phone { height: 300px; align-items: flex-start; padding-bottom: 0; }
+  .project--app .project-media--phone img { max-height: none; width: min(62%, 230px); max-width: none; }
+  .project-media--phones { align-items: flex-start; gap: var(--s-4); padding-bottom: 0; }
+  .project--app .project-media--phones img { width: min(44%, 210px); translate: none; border-radius: 22px 22px 0 0; }
+  .project--app .project-media--phones img + img { margin-left: 0; margin-top: var(--s-6); translate: none; }
+  .project--feature .project-features { grid-template-columns: 1fr; }
 
 
   .contact-main, .contact-form-wrap { grid-column: 1 / -1; }
@@ -1557,6 +1638,7 @@ html:not(.js) .cert-flip, html:not(.js) .cert-unflip { display: none; }
   .field-row { grid-template-columns: 1fr; }
   .contact-list > div { grid-template-columns: 1fr; gap: 0; }
   .tfg-details > div { grid-template-columns: 1fr; gap: 0.1rem; }
+  .project-facts div { grid-template-columns: 1fr; gap: 0.1rem; }
 
   .viewer-bar { padding: var(--s-3); }
   .viewer-title { width: 100%; font-size: var(--fs-base); }

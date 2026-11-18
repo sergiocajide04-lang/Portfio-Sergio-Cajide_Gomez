@@ -78,6 +78,11 @@
     'Análisis de negocio': 'Business analysis',
     'Decisiones basadas en datos': 'Data-driven decision making',
     'Transformación digital': 'Digital transformation',
+    'Desarrollo de aplicaciones web': 'Web application development',
+    'Aplicaciones web tipadas, como MyFinance y REFRUN': 'Typed web apps, such as MyFinance and REFRUN',
+    'Interfaces de MyFinance y REFRUN': 'The interfaces of MyFinance and REFRUN',
+    'Bases de datos de mis aplicaciones, con Supabase': 'Databases for my apps, with Supabase',
+    'Control de versiones y publicación de proyectos': 'Version control and project publishing',
     'Gestión de proyectos': 'Project management',
     'Competencias': 'Soft skills',
     'Liderazgo': 'Leadership',
@@ -221,7 +226,6 @@
     'Limpieza y análisis exploratorio': 'Data cleaning and exploratory analysis',
     'Consultas a bases de datos': 'Database queries',
     'Análisis estadístico': 'Statistical analysis',
-    'Programación orientada a objetos': 'Object-oriented programming',
     'Modelado de datos e informes': 'Data modelling and reports',
     'Preparando la certificación PL-300': 'Preparing for the PL-300 certification',
     'Análisis de datos y modelos de gestión': 'Data analysis and management models',
@@ -256,6 +260,81 @@
     'Ene — Abr 2024': 'Jan — Apr 2024',
     'Programa de Santander X para desarrollar habilidades emprendedoras y conectar con el ecosistema de startups y talento joven.':
       'Santander X programme to develop entrepreneurial skills and connect with the startup and young talent ecosystem.',
+
+    'Programas': 'Programmes',
+    'ATLIC · Atlantic Innoblue Communities': 'ATLIC · Atlantic Innoblue Communities',
+    'Proyecto europeo ·': 'European project ·',
+    'Erasmus+ ·': 'Erasmus+ ·',
+    'Programa de emprendimiento ·': 'Entrepreneurship programme ·',
+
+    /* Proyectos de software */
+    'Problema': 'Problem',
+    'Objetivo': 'Goal',
+    'Mi aportación': 'My contribution',
+    'Funcionalidades': 'Features',
+    'Tecnologías': 'Technologies',
+    'Explorar demo': 'Explore demo',
+    'Acceder a la aplicación': 'Open the app',
+    'Visitar proyecto': 'Visit project',
+    'Ver código': 'View code',
+    'Proyecto personal · Aplicación web': 'Personal project · Web app',
+    'Proyecto personal · Aplicación web (PWA)': 'Personal project · Web app (PWA)',
+    'Finanzas personales en un solo panel': 'Personal finance in a single dashboard',
+    'Pantalla de inicio de la demo de MyFinance en el móvil, con datos ficticios: patrimonio total, gráfico de evolución e indicadores':
+      'MyFinance demo home screen on mobile with fictitious data: total net worth, trend chart and indicators',
+    'Pantalla de inversiones de la demo de MyFinance en el móvil, con datos ficticios: valor de la cartera, rentabilidad y evolución':
+      'MyFinance demo investments screen on mobile with fictitious data: portfolio value, returns and trend',
+    'Aplicación de finanzas personales que reúne en un solo panel las cuentas bancarias, conectadas a la aplicación, y la cartera de inversiones. Es solo de consulta: no hace pagos ni operaciones y nunca pide ni guarda las claves bancarias.':
+      'Personal finance app that brings the bank accounts connected to the app and the investment portfolio together in a single dashboard. It is read-only: it makes no payments or trades and never asks for or stores bank credentials.',
+    'Las cuentas de varios bancos y las inversiones estaban repartidas en aplicaciones distintas.':
+      'Accounts at several banks and the investments were spread across different apps.',
+    'Ver en un único sitio, de forma privada y segura, el patrimonio, los movimientos, los gastos y la cartera.':
+      'See net worth, transactions, spending and the portfolio in one place, privately and securely.',
+    'Proyecto personal: arquitectura, base de datos, integraciones, diseño de la interfaz y desarrollo.':
+      'Personal project: architecture, database, integrations, interface design and development.',
+    'Conexión de solo lectura con los bancos mediante Open Banking (PSD2) y sincronización automática.':
+      'Read-only bank connections through Open Banking (PSD2) with automatic sync.',
+    'Patrimonio total y su evolución, sumando cuentas e inversiones.': 'Total net worth and its trend, combining accounts and investments.',
+    'Movimientos con búsqueda y filtros, categorización automática y reglas por comercio.':
+      'Transactions with search and filters, automatic categorisation and per-merchant rules.',
+    'Analítica de ingresos, gastos, ahorro y comercios por periodos.': 'Analytics of income, spending, savings and merchants by period.',
+    'Cartera de inversiones: posiciones, rentabilidad, dividendos y ficha de cada valor.':
+      'Investment portfolio: holdings, returns, dividends and a detail page for each security.',
+    'Asistente que responde preguntas en lenguaje natural sobre gastos, saldos y cartera, sin IA externa.':
+      'Assistant that answers natural-language questions about spending, balances and the portfolio, with no external AI.',
+    'Acceso privado con verificación en dos pasos obligatoria y exportación de datos en JSON y CSV.':
+      'Private access with mandatory two-step verification and data export to JSON and CSV.',
+    'Aplicación instalable (PWA) con modo claro y oscuro.': 'Installable app (PWA) with light and dark mode.',
+    'Explorar demo de MyFinance': 'Explore the MyFinance demo',
+    'Demo con datos ficticios. La aplicación y su código son privados.': 'Demo with fictitious data. The app and its code are private.',
+
+    'Reto de carrera para árbitros de hockey sobre patines': 'Running challenge for roller hockey referees',
+    'Pantalla de inicio de la demo de REFRUN con datos ficticios: kilómetros pendientes, cumplimiento de la temporada y accesos a registrar':
+      'REFRUN demo home screen with fictitious data: remaining kilometres, season progress and shortcuts to log activity',
+    'Aplicación para un grupo de árbitros de hockey sobre patines: los goles y las tarjetas de cada partido se convierten en los kilómetros que el árbitro debe correr esa semana. Calcula objetivos y cumplimiento y muestra la clasificación de toda la temporada.':
+      'App for a group of roller hockey referees: the goals and cards in each match become the kilometres the referee has to run that week. It calculates targets and progress and shows the ranking for the whole season.',
+    'Registro de partidos con cálculo automático del objetivo semanal en kilómetros.': 'Match logging with automatic calculation of the weekly target in kilometres.',
+    'Registro de entrenamientos leyendo capturas de Strava, Apple Fitness o máquinas de gimnasio (OCR en el navegador; las imágenes no se suben).':
+      'Workout logging by reading screenshots from Strava, Apple Fitness or gym machines (in-browser OCR; images are never uploaded).',
+    'Clasificación semanal y de temporada, estadísticas y perfil de cada árbitro.': 'Weekly and season rankings, statistics and a profile for each referee.',
+    'Grupos con invitaciones, roles, temporadas e historial de cambios.': 'Groups with invitations, roles, seasons and a change history.',
+    'Recordatorios con notificaciones push e instalación en el móvil.': 'Push notification reminders and installation on mobile.',
+    'Desarrollo íntegro: diseño, programación y publicación.': 'Built entirely by me: design, development and deployment.',
+    'Explorar demo de REFRUN': 'Explore the REFRUN demo',
+    'Acceder a la aplicación REFRUN (se abre en una pestaña nueva)': 'Open the REFRUN app (opens in a new tab)',
+    'de REFRUN en GitHub (se abre en una pestaña nueva)': 'for REFRUN on GitHub (opens in a new tab)',
+
+    'Sitio web': 'Website',
+    'Edición 2027': '2027 edition',
+    'Semana Santa de León': 'Holy Week in León',
+    'Portada de la web de la Semana Santa de León 2027': 'Home page of the León Holy Week 2027 website',
+    'Web informativa de la Semana Santa de León 2027 para consultar el programa de procesiones y conocer las cofradías.':
+      'Information website for Holy Week 2027 in León, with the procession programme and the brotherhoods.',
+    'Programa día a día con horarios, itinerarios, pasos y cofradías.': 'Day-by-day programme with times, routes, floats and brotherhoods.',
+    'Mapas de los recorridos y cuenta atrás.': 'Route maps and a countdown.',
+    'Las 16 cofradías con su historia, bandas y carteles.': 'The 16 brotherhoods with their history, bands and posters.',
+    'Diseño y desarrollo de la web.': 'Website design and development.',
+    'Visitar el proyecto Semana Santa de León (se abre en una pestaña nueva)': 'Visit the León Holy Week project (opens in a new tab)',
 
     /* Cursos y certificaciones */
     'Formación complementaria': 'Further training',
@@ -300,15 +379,15 @@
   /* Bloques con marcado interno, traducidos como un todo */
   const EN_HTML = {
     'hero.headline': 'I read a business <span class="marker">through its data.</span>',
-    'title.perfil': 'Business, technology <em>and data</em>',
-    'title.exp': 'Professional <em>experience</em>',
-    'title.form': 'Academic <em>background</em>',
-    'title.cert': 'Certifications in <em>data and analytics</em>',
-    'title.tools': 'Tools <em>and technologies</em>',
-    'title.proj': 'Projects <em>and programmes</em>',
-    'title.cursos': 'Courses and <em>certifications</em>',
+    'title.perfil': 'Business, technology and data',
+    'title.exp': 'Professional experience',
+    'title.form': 'Academic background',
+    'title.cert': 'Certifications in data and analytics',
+    'title.tools': 'Tools and technologies',
+    'title.proj': 'Projects and programmes',
+    'title.cursos': 'Courses and certifications',
     'title.contact': 'Let’s talk',
-    'title.skills': 'Key <em>skills</em>',
+    'title.skills': 'Key skills',
     'profile.p1': 'I studied the <strong>Bachelor’s Degree in Business and Technology</strong> at the University of Santiago de Compostela, with a <strong>specialisation in Technology</strong>. In 2026 I did two internships: one in <strong>revenue management</strong>, analysing hotel bookings, occupancy and demand, and one in <strong>digital marketing</strong>, measuring web traffic, keywords and campaigns.',
     'profile.p2': 'That same year I completed the <strong>IBM Data Science</strong> and <strong>Google Advanced Data Analytics</strong> professional certificates, and I am now preparing for the <strong>Microsoft PL-300</strong> Power BI certification. I keep learning about data analysis and machine learning.',
     'profile.p3': 'Outside work, I coach at Hockey Club Riazor and referee matches in regional roller hockey competitions.',
